@@ -1,0 +1,17 @@
+question,expected_file,top1_file,top3_files,top3_hit,top1_hit
+My top-up money was deducted but the recharge did not go through. When will I get it back?,recharge_and_refund_policy.txt,recharge_and_refund_policy.txt,"recharge_and_refund_policy.txt, recharge_and_refund_policy.txt, recharge_and_refund_policy.txt",True,True
+I paid cash at a shop and need my money returned. How long does that take?,recharge_and_refund_policy.txt,recharge_and_refund_policy.txt,"recharge_and_refund_policy.txt, recharge_and_refund_policy.txt, recharge_and_refund_policy.txt",True,True
+I topped up the wrong customer ID by mistake. Can the payment be moved?,recharge_and_refund_policy.txt,recharge_and_refund_policy.txt,"recharge_and_refund_policy.txt, cancellation_policy.txt, retention_offers_policy.txt",True,True
+What happens if my automatic payment does not go through?,recharge_and_refund_policy.txt,recharge_and_refund_policy.txt,"recharge_and_refund_policy.txt, recharge_and_refund_policy.txt, recharge_and_refund_policy.txt",True,True
+Can I switch to a cheaper pack right away?,plan_change_policy.txt,plan_change_policy.txt,"plan_change_policy.txt, plan_change_policy.txt, retention_offers_policy.txt",True,True
+How many extra channel packs can I keep at once?,plan_change_policy.txt,plan_change_policy.txt,"plan_change_policy.txt, plan_change_policy.txt, retention_offers_policy.txt",True,True
+What does it cost to get an HD capable box if I am on a Standard plan?,plan_change_policy.txt,plan_change_policy.txt,"plan_change_policy.txt, technical_support_policy.txt, plan_change_policy.txt",True,True
+Which discount does a long-term subscriber who is likely to leave get?,retention_offers_policy.txt,retention_offers_policy.txt,"retention_offers_policy.txt, retention_offers_policy.txt, plan_change_policy.txt",True,True
+Can a customer take two offers back to back?,retention_offers_policy.txt,retention_offers_policy.txt,"retention_offers_policy.txt, cancellation_policy.txt, retention_offers_policy.txt",True,True
+My picture keeps breaking up and freezing. What will the company do first?,technical_support_policy.txt,technical_support_policy.txt,"technical_support_policy.txt, technical_support_policy.txt, plan_change_policy.txt",True,True
+How soon does an engineer visit a Premium customer's home?,technical_support_policy.txt,technical_support_policy.txt,"technical_support_policy.txt, technical_support_policy.txt, plan_change_policy.txt",True,True
+What is the fee for not sending the set top box back after closing the account?,cancellation_policy.txt,cancellation_policy.txt,"cancellation_policy.txt, cancellation_policy.txt, plan_change_policy.txt",True,True
+Who won the cricket world cup final?,,recharge_and_refund_policy.txt,"recharge_and_refund_policy.txt, recharge_and_refund_policy.txt, cancellation_policy.txt",False,False
+Give me a recipe for paneer butter masala.,,plan_change_policy.txt,"plan_change_policy.txt, cancellation_policy.txt, plan_change_policy.txt",False,False
+Does the company offer a student discount?,,retention_offers_policy.txt,"retention_offers_policy.txt, retention_offers_policy.txt, cancellation_policy.txt",False,False
+Is international roaming available on the mobile app?,,plan_change_policy.txt,"plan_change_policy.txt, cancellation_policy.txt, plan_change_policy.txt",False,False

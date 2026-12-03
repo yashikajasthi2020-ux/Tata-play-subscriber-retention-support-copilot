@@ -1,0 +1,33 @@
+TATA PLAY PART B - CHURN MODELLING REPORT
+=========================================
+
+LOGISTIC REGRESSION TEST RESULTS
+LR Test Precision: 0.4574
+LR Test Recall: 0.8350
+LR Test F1: 0.5911
+LR Test Cost INR: 51000
+
+Rows used: 2400
+Churners: 514
+Churn rate: 21.4167%
+Train rows: 1440
+Validation rows: 480
+Test rows: 480
+Selected model: Random Forest
+Selected validation threshold: 0.30
+Test TN: 310
+Test FP: 67
+Test FN: 29
+Test TP: 74
+Test precision: 0.5248
+Test recall: 0.7184
+Test F1: 0.6066
+Test cost INR: 54900
+No-action cost INR: 123600
+Offer-everyone cost INR: 113100
+Reload predictions identical: True
+
+Leakage columns excluded from final model:
+closure_request_logged, next_cycle_recharge_inr
+
+Test set was held out before preprocessing, tuning, and threshold selection.
